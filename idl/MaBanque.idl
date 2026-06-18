@@ -1,0 +1,32 @@
+module MonModl{
+    typedef sequence <string> List;
+
+  interface MaBanque{
+
+    double conversionMonnaie(in double mt, in long choix) ;
+
+    void creationDeCompte(in double somme) ;
+  
+    boolean connection(in long long code, in string login, in string motDePasse) ;
+  
+    void crediter(in long long code, in double somme) ;
+  
+    void debiter(in long long code,in double somme) ;
+  
+    void virer(in double montant,in long long source, in long long dest) ;
+  
+    string consultationDeCompte(in long long code) ;
+  
+    void nouvelleAdresse(in long long login,in string adresse) ;
+  
+    void numeroDeTel(in long long login, in string adresse) ;
+  
+    List historique(in long long login) ;
+  
+    void supprimerCompte(in long long login) ;
+
+    void changerUserName(in long long login, in string userName);
+
+    void changerPassWord(in long long login, in string password);
+  };
+};

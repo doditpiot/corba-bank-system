@@ -1,0 +1,20 @@
+# Java build output
+build/
+bin/
+out/
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE files
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
